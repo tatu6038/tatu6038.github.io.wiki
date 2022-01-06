@@ -1,1 +1,1 @@
-Welcome to the tatu6038.github.io wiki!
+**tatu6038.github.ioのwikiへようこそ！**
